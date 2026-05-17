@@ -1,0 +1,42 @@
+/* 
+body { font-family: Inter, sans-serif; }
+.page { min-height: 80vh; }
+.card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.product-card:hover { transform: translateY(-6px); }
+.product-card { transition: .3s; }
+.shimmer {
+  height: 280px;
+  border-radius: 1rem;
+  background: linear-gradient(90deg,#eee 25%,#ddd 50%,#eee 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+} */
+
+
+body { font-family: Inter, sans-serif; background: #F9F9F9; }
+.page { min-height: 80vh; }
+.card, .product-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+.product-card:hover { transform: translateY(-6px); }
+.product-card img { border-radius: 12px; height: 220px; width: 100%; object-fit: cover; }
+button { transition: 0.3s; }
+button:hover { transform: scale(1.03); }
+.shimmer {
+  height: 280px;
+  border-radius: 16px;
+  background: linear-gradient(90deg,#eee 25%,#ddd 50%,#eee 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
